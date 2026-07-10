@@ -1,0 +1,313 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.5" pages="3">
+  <diagram name="Summary" id="Hp21X8m5oZZHcWSqMtVv">
+    <mxGraphModel dx="1665" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="AggbP27SoFQKLj01wkAY-1" value="Fetch ERA5 data from CDS API" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-2" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="1" source="AggbP27SoFQKLj01wkAY-3" target="AggbP27SoFQKLj01wkAY-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="160" as="sourcePoint" />
+            <mxPoint x="440" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-3" value="Train model based on fetched data" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-4" value="Fetch historical TC formation data from IBTRAcS" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="190" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-5" value="" style="endArrow=none;html=1;rounded=0;entryX=0.417;entryY=1.017;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="1" source="AggbP27SoFQKLj01wkAY-3" target="AggbP27SoFQKLj01wkAY-4" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="410" as="sourcePoint" />
+            <mxPoint x="440" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-6" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" target="AggbP27SoFQKLj01wkAY-3" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="280" as="sourcePoint" />
+            <mxPoint x="440" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" parent="1" source="AggbP27SoFQKLj01wkAY-8" target="AggbP27SoFQKLj01wkAY-16" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="216" y="360" />
+              <mxPoint x="488" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-8" value="&lt;div&gt;Fetch real-time &quot;initialisation&quot; data&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="280" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-9" value="" style="endArrow=none;html=1;rounded=0;entryX=0.433;entryY=1.017;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="AggbP27SoFQKLj01wkAY-8" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="162" y="400" as="sourcePoint" />
+            <mxPoint x="440" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" parent="1" source="AggbP27SoFQKLj01wkAY-12" target="AggbP27SoFQKLj01wkAY-19" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" parent="1" source="AggbP27SoFQKLj01wkAY-12" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="128" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-12" value="Run the model based on personal AI output" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="90" y="400" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-13" value="Fetch ECMWF/NCEP extended forecasts" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="442" y="250" width="146" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" parent="1" source="AggbP27SoFQKLj01wkAY-16" target="AggbP27SoFQKLj01wkAY-19" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" parent="1" source="AggbP27SoFQKLj01wkAY-16" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="640" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="488" y="610" />
+              <mxPoint x="181" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-16" value="Run the model based on physics-based solutions." style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="450" y="390" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-17" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="1" source="AggbP27SoFQKLj01wkAY-16" target="AggbP27SoFQKLj01wkAY-13" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="482" y="380" as="sourcePoint" />
+            <mxPoint x="532" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" parent="1" source="AggbP27SoFQKLj01wkAY-19" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-19" value="Run the model based on both AI and physics-based solutions as &quot;hybrid&quot; combination." style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="270" y="470" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-20" value="Output of data" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="90" y="640" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-21" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;BASIC SUMMARY OF PROJECT&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="420" y="20" width="380" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-22" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="20" y="260" as="sourcePoint" />
+            <mxPoint x="380" y="30" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="320" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-23" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="640" y="370" as="sourcePoint" />
+            <mxPoint x="20" y="370" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-24" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="20" y="580" as="sourcePoint" />
+            <mxPoint x="640" y="370" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="640" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-25" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="320" y="260" as="sourcePoint" />
+            <mxPoint x="640" y="370" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="440" y="200" />
+              <mxPoint x="640" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-26" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;STAGE 1&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="200" y="220" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-27" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;STAGE 2&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="510" y="210" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="AggbP27SoFQKLj01wkAY-28" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;STAGE 3&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="510" y="530" width="120" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Stage 1 chart" id="WJb17GDqa8-L6R_svEin">
+    <mxGraphModel dx="1665" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="E_Nvy0RM3Kaq8TISRCn3-1" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;STAGE 1&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="85" y="10" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mKx6c5S8MIiew75veIZK-1" value="&lt;span id=&quot;docs-internal-guid-a1d2694d-7fff-0333-cfc7-4e712cef1deb&quot;&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;Fetch daily 1991-2020 ERA5 data for the following variables:&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;- Sea surface temperature/anomaly&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;- 850mb Zonal Wind/anomaly&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;- 200mb Zonal Wind/anomaly&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;- 200mb Velocity Potential anomaly&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;- Outgoing Longwave Radiation anomaly&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;- Quantative Precipitation Forecast anomaly&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;- 500mb Geopotential Height anomaly&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;You can do this with the Copernicus Data Service API (which you have in&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;personal code already).&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;Data will be fetched once every day from 1991-2020 for the time 0z, using&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;the daily-averaged pressure levels dataset. This is to limit pressure on the available computing power and with the understanding that hourly variations in the broader multi-basin conditions are minimal at most.&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;ERA5 data will be fetched for 10958 days (x10) for total of 109580 imgs&lt;/p&gt;&lt;/span&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="10" y="50" width="440" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="mKx6c5S8MIiew75veIZK-2" value="&lt;span id=&quot;docs-internal-guid-a1d2694d-7fff-0333-cfc7-4e712cef1deb&quot;&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;Fetch Tropical Cyclone formation history (1991-2020) from the IBTRAcS database CSV file.&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;I want data to be as consistent globally as possible,&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;so only National Hurricane Center/Joint Typhoon Warning Center will be used. You can find this under columns &quot;USA_[variable]&quot;. You will need to filter for the following using pandas:&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;- USA_STATUS&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;- USA_ISO_TIME&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;-&amp;nbsp; USA_LAT&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;- USA_LON&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;- USA_ATCF_ID&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;Filter USA_STATUS for all TS and SS points, to allow for consistency with the analyses between NHC/JTWC (JTWC has autoflagged TD status before TC status in the ATCF system)&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;Filter TC USA_ISO_TIME only for day/year of formation, since we are using a daily-resolution ERA5 dataset and we&#39;re looking only for formation times.&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;USA_LAT and USA_LON are both needed to analyse position of formation relative to the conditions in the ERA5 analyses.&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;USA_ATCF_ID are filtered to be used only once for each TC and so they can be identified, being at the point of formation analysed. It&#39;ll be tracked to make sure there are no duplicates or extended analyses.&lt;/p&gt;&lt;p style=&quot;line-height:1.38;margin-top:0pt;margin-bottom:0pt;&quot; dir=&quot;ltr&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;/span&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="460" y="20" width="630" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="dpMmgzjlFHuNFVNr6si9-1" value="Plot all associated ERA5 variables and TC data where applicable, along a daily-averaged temporal resolution.&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;ERA5 variables will have data in .grib files, requiring the netcdf4 library and the grib engine (built-in) for opening.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;You will have to do this 109580 times, see how you could do this most effectively without being rate limited by CDS.&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="165" y="430" width="210" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="qtfqO74rNoHBRwnf10Lh-2" value="Organize all plotted ERA5 data into file, for reuse in the future" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="150" y="700" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GwH3sJ94A8nFuryDO9OW-1" value="Train a deep learning model, taking into account patterns from the ERA5 data to TC formation data from the TC data file.&lt;div&gt;&lt;br&gt;&lt;div&gt;(You will need to look into hardware capabilities: minimum 12gb VRAM, 24-32GB RAM, 8 cores CPU, 1TB SSD and all for budget of £1,000)&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="665" width="260" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="GwH3sJ94A8nFuryDO9OW-2" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="mKx6c5S8MIiew75veIZK-1" target="dpMmgzjlFHuNFVNr6si9-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="700" y="430" as="sourcePoint" />
+            <mxPoint x="750" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GwH3sJ94A8nFuryDO9OW-3" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="mKx6c5S8MIiew75veIZK-2" target="dpMmgzjlFHuNFVNr6si9-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="799" y="230" as="sourcePoint" />
+            <mxPoint x="750" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GwH3sJ94A8nFuryDO9OW-4" value="Append new SST/SSTA values into TC file for training data. Specific values under TCs are important to be considered as they may be wrongly interpreted through the decreased resolution of a ML output." style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="800" y="480" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="GwH3sJ94A8nFuryDO9OW-7" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="sqsCwb5eyW4rDakedNir-2" target="GwH3sJ94A8nFuryDO9OW-4" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="800" y="230" as="sourcePoint" />
+            <mxPoint x="1000" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GwH3sJ94A8nFuryDO9OW-10" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="dpMmgzjlFHuNFVNr6si9-1" target="qtfqO74rNoHBRwnf10Lh-2" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="700" y="430" as="sourcePoint" />
+            <mxPoint x="750" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GwH3sJ94A8nFuryDO9OW-11" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="qtfqO74rNoHBRwnf10Lh-2" target="GwH3sJ94A8nFuryDO9OW-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="700" y="430" as="sourcePoint" />
+            <mxPoint x="750" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GwH3sJ94A8nFuryDO9OW-12" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="GwH3sJ94A8nFuryDO9OW-4" target="GwH3sJ94A8nFuryDO9OW-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="700" y="430" as="sourcePoint" />
+            <mxPoint x="750" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GwH3sJ94A8nFuryDO9OW-14" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.531;exitY=1.008;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="GwH3sJ94A8nFuryDO9OW-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="620" y="740" as="sourcePoint" />
+            <mxPoint x="668" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GwH3sJ94A8nFuryDO9OW-5" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;shadow=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="dpMmgzjlFHuNFVNr6si9-1" target="sqsCwb5eyW4rDakedNir-2" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="700" y="430" as="sourcePoint" />
+            <mxPoint x="560" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sqsCwb5eyW4rDakedNir-2" value="Retrieve direct SST/SSTA values under TC positions using TC data from CSV file&amp;nbsp;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="460" y="500" width="310" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sqsCwb5eyW4rDakedNir-3" value="Save model architecture in JSON file for future use." style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="550" y="860" width="260" height="130" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Stage 2 chart" id="Ww8acyJKXF0OTPI1C8Ju">
+    <mxGraphModel dx="1665" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-0" />
+        <mxCell id="QFwFc81m5cg_SZMYV8On-1" parent="QFwFc81m5cg_SZMYV8On-0" />
+        <mxCell id="QFwFc81m5cg_SZMYV8On-2" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;STAGE 2&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="QFwFc81m5cg_SZMYV8On-1">
+          <mxGeometry x="85" y="10" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-3" value="&amp;nbsp;Fetch real-time data used a base, the initialisation. Model forecasts for t=0 will be fetched through the ecmwf-opendata API for purely AI forecasts and for ECMWF-based forecasts. Look into pvlib-python API for fetching NCEP forecasts for when NCEP-based forecasts are produced. Initial variables fetched from these APIs will be the following. You may want 7-day averaged versions of these for better consideration of the current progression of large-scale variables?&lt;div&gt;&lt;br&gt;&lt;div&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;- 850mb Zonal Wind/anomaly&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;- 200mb Zonal Wind/anomaly&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;- 200mb Velocity Potential anomaly&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;- Outgoing Longwave Radiation anomaly&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;- Quantative Precipitation Forecast anomaly&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;- 500mb Geopotential Height anomaly&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;For SST/SSTA, use the latest single OISST analysis and have the same values considered for the forecast period. There is little variability or effect of SST &amp;amp; change over 2-3 week periods.&amp;nbsp;&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="QFwFc81m5cg_SZMYV8On-1">
+          <mxGeometry x="10" y="50" width="440" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-4" value="&amp;nbsp;Fetch NCEP GEFS and ECMWF extended range forecast data through ecmwf-opendata and pvlib-python APIs. They will most likely be in grib2 or similar format and may need to be opened with netcdf. Fetch the following variables from daily 0z runs:&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;- 850mb Zonal Wind/anomaly&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;- 200mb Zonal Wind/anomaly&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;- 200mb Velocity Potential anomaly&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;- Outgoing Longwave Radiation anomaly&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;- Quantative Precipitation Forecast anomaly&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;- 500mb Geopotential Height anomaly&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;Fetch daily 7-day averaged data. NCEP forecasts extend to 840 hours (35 days), ECMWF forecasts to 46 days. Data can only start on day 7.&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;NCEP GEFS:&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;(35 - 7) x 8 = 224 images + 2 SST/SSTA&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;ECMWF extended:&lt;/p&gt;&lt;p style=&quot;line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;&quot; dir=&quot;ltr&quot;&gt;(46 - 7) x 8 = 312 images + 2 SST/SSTA&lt;/p&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="QFwFc81m5cg_SZMYV8On-1">
+          <mxGeometry x="480" width="340" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-5" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="QFwFc81m5cg_SZMYV8On-1">
+          <mxGeometry x="127.5" y="410" width="205" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-6" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="QFwFc81m5cg_SZMYV8On-1">
+          <mxGeometry x="150" y="700" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-7" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="QFwFc81m5cg_SZMYV8On-1">
+          <mxGeometry x="530" y="665" width="260" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-8" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="QFwFc81m5cg_SZMYV8On-1" source="QFwFc81m5cg_SZMYV8On-3" target="QFwFc81m5cg_SZMYV8On-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="700" y="430" as="sourcePoint" />
+            <mxPoint x="750" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-9" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="QFwFc81m5cg_SZMYV8On-1" source="QFwFc81m5cg_SZMYV8On-4" target="QFwFc81m5cg_SZMYV8On-17">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="799" y="230" as="sourcePoint" />
+            <mxPoint x="750" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-10" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="QFwFc81m5cg_SZMYV8On-1">
+          <mxGeometry x="800" y="480" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-11" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="QFwFc81m5cg_SZMYV8On-1" source="QFwFc81m5cg_SZMYV8On-17" target="QFwFc81m5cg_SZMYV8On-10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="800" y="230" as="sourcePoint" />
+            <mxPoint x="1000" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-12" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="QFwFc81m5cg_SZMYV8On-1" source="QFwFc81m5cg_SZMYV8On-5" target="QFwFc81m5cg_SZMYV8On-6">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="700" y="430" as="sourcePoint" />
+            <mxPoint x="750" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-13" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="QFwFc81m5cg_SZMYV8On-1" source="QFwFc81m5cg_SZMYV8On-6" target="QFwFc81m5cg_SZMYV8On-7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="700" y="430" as="sourcePoint" />
+            <mxPoint x="750" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-14" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="QFwFc81m5cg_SZMYV8On-1" source="QFwFc81m5cg_SZMYV8On-10" target="QFwFc81m5cg_SZMYV8On-7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="700" y="430" as="sourcePoint" />
+            <mxPoint x="750" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-15" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.531;exitY=1.008;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="QFwFc81m5cg_SZMYV8On-1" source="QFwFc81m5cg_SZMYV8On-7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="620" y="740" as="sourcePoint" />
+            <mxPoint x="668" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-16" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;shadow=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="QFwFc81m5cg_SZMYV8On-1" source="QFwFc81m5cg_SZMYV8On-5" target="QFwFc81m5cg_SZMYV8On-17">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="700" y="430" as="sourcePoint" />
+            <mxPoint x="560" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-17" value="If 7 day averaged data not available on demand, calculate 7-day averages of the desired variables from daily standalone predictions. Combine data values (magnitude for each position) and divide by 7.&amp;nbsp;" style="whiteSpace=wrap;html=1;" vertex="1" parent="QFwFc81m5cg_SZMYV8On-1">
+          <mxGeometry x="460" y="385" width="310" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwFc81m5cg_SZMYV8On-18" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="QFwFc81m5cg_SZMYV8On-1">
+          <mxGeometry x="550" y="860" width="260" height="130" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
